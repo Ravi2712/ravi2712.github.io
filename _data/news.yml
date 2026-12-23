@@ -19,6 +19,10 @@
     - type: Milestone
       month: Dec
       text: Passed my Ph.D. prospectus oral exam.
+    - type: General
+      month: Dec
+      text: >-
+        Launched [Dots](/dots/){:target="_blank" rel="noopener"}, a private, on-device AI app that curates moments from your photo library on Mac and Windows.
     - type: Submitted
       month: Oct
       text: >-

@@ -5,8 +5,10 @@
 
 <script>
   // Open every link that leaves this site in a new tab.
+  // Own-site links can be absolute (theme uses site.url), so localhost/127.0.0.1/mrjaypatel.com all count as "this site".
+  var ownHosts = [location.hostname, 'mrjaypatel.com', 'localhost', '127.0.0.1'];
   document.querySelectorAll('a[href]').forEach(function (a) {
-    if (/^https?:/.test(a.protocol) && a.hostname !== location.hostname) {
+    if (/^https?:/.test(a.protocol) && ownHosts.indexOf(a.hostname) === -1) {
       a.target = '_blank';
       a.rel = 'noopener';
     }

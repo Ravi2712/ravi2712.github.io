@@ -124,6 +124,12 @@
 .author__bio {
   margin: 0;
 
+  // p.author__bio beats the sidebar's generic `p { font-size: $type-size-6 }`
+  @at-root p#{&} {
+    font-size: 0.95em;
+    line-height: 1.4;
+  }
+
   @include breakpoint($large) {
     margin-top: 10px;
     margin-bottom: 20px;
@@ -218,6 +224,13 @@
 
   li {
     white-space: nowrap;
+    font-size: 0.9em; // up from the sidebar's 0.75em
+    margin-bottom: 0.35em;
+
+    i {
+      font-size: 1.15em;
+      margin-right: 0.2em;
+    }
   }
 
   a {
@@ -226,12 +239,30 @@
     padding-right: 5px;
     padding-top: 2px;
     padding-bottom: 2px;
-    color: inherit;
+    color: $link-color; // accent, so links read as clickable (location stays plain text)
     font-size: $type-size-5;
     text-decoration: none;
 
     &:hover {
       text-decoration: underline;
     }
+
+    // icons keep their own color; brand colors (e.g. LinkedIn) still win via .social-icons
+    i {
+      color: $text-color;
+    }
+  }
+}
+
+/* Research tagline under the bio (p. beats the sidebar's generic p size) */
+p.author__tagline {
+  margin: 0.4em 0 0;
+  font-size: 0.85em;
+  line-height: 1.4;
+  color: var(--text-soft);
+
+  // pull up under the bio's 20px bottom margin on desktop
+  @include breakpoint($large) {
+    margin: -14px 0 20px;
   }
 }

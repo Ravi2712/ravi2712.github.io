@@ -1,0 +1,32 @@
+{%- comment -%}
+  Publication table from Google Scholar (_data/scholar.json, refreshed weekly).
+    {% include scholar-pubs.html %}                  → newest first
+    {% include scholar-pubs.html sort="citations" %} → most cited first
+  Your name (site.scholar_name, as Scholar abbreviates it) is bolded.
+{%- endcomment -%}
+{%- assign scholar = site.data.scholar -%}
+{%- if include.sort == "citations" -%}
+{%- assign scholar_pubs = scholar.publications | sort: "citations" | reverse -%}
+{%- else -%}
+{%- assign scholar_pubs = scholar.publications -%}
+{%- endif -%}
+{%- assign scholar_me = site.scholar_name | escape -%}
+{%- capture scholar_me_bold -%}<strong>{{ scholar_me }}</strong>{%- endcapture -%}
+<div class="scholar-stats">
+<div class="scholar-stat"><span class="scholar-stat__num">{{ scholar.citations }}</span><span class="scholar-stat__label">Citations</span></div>
+<div class="scholar-stat"><span class="scholar-stat__num">{{ scholar.h_index }}</span><span class="scholar-stat__label">h-index</span></div>
+<div class="scholar-stat"><span class="scholar-stat__num">{{ scholar.i10_index }}</span><span class="scholar-stat__label">i10-index</span></div>
+</div>
+<table class="scholar-table">
+<thead><tr><th>Title</th><th class="scholar-table__num">Cited by</th><th class="scholar-table__num">Year</th></tr></thead>
+<tbody>
+{%- for pub in scholar_pubs -%}
+<tr>
+<td><a class="scholar-table__title" href="{{ pub.url }}">{{ pub.title | escape }}</a><div class="scholar-table__meta">{{ pub.authors | escape | replace: scholar_me, scholar_me_bold }}</div><div class="scholar-table__meta">{{ pub.venue | escape }}</div></td>
+<td class="scholar-table__num">{%- if pub.citations > 0 -%}<a href="{{ pub.citations_url }}">{{ pub.citations }}</a>{%- endif -%}</td>
+<td class="scholar-table__num">{{ pub.year }}</td>
+</tr>
+{%- endfor -%}
+</tbody>
+</table>
+<p class="scholar-source">Source: <a href="{{ scholar.profile_url }}">Google Scholar</a>, updated {{ scholar.updated | date: "%b %-d, %Y" }}.</p>

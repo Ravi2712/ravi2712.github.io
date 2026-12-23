@@ -1,0 +1,121 @@
+/* ==========================================================================
+   PUBLICATIONS LIST (homepage "Selected Publications" and /publications/)
+   Colors come from the CSS custom properties in _palette.scss.
+   ========================================================================== */
+
+.pub-filters {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.4em;
+  margin: 0.5em 0 0.75em;
+}
+
+.pub-filters__label {
+  font-size: $type-size-6;
+  color: var(--gray);
+  margin-right: 0.2em;
+}
+
+.pub-filter,
+.pub-topic {
+  font: inherit;
+  font-size: $type-size-6;
+  line-height: 1.4;
+  padding: 0.25em 0.75em;
+  border: 1px solid var(--accent);
+  border-radius: 999px;
+  background: var(--surface);
+  color: var(--accent);
+  cursor: pointer;
+  transition: background 0.15s, color 0.15s;
+
+  &:hover,
+  &.is-active {
+    background: var(--accent);
+    color: var(--surface);
+  }
+}
+
+.pub-topic {
+  font-size: $type-size-7;
+  padding: 0.1em 0.6em;
+  border-color: var(--accent-soft);
+  background: var(--accent-soft);
+}
+
+.pub-rows {
+  list-style: none;
+  margin: 0 0 1em;
+  padding: 0;
+  border-top: 1px solid var(--border);
+}
+
+.pub-row {
+  display: grid;
+  grid-template-columns: 4.5em 1fr;
+  gap: 1em;
+  padding: 0.9em 0;
+  border-bottom: 1px solid var(--border);
+
+  &[hidden] {
+    display: none;
+  }
+
+  @media (max-width: $small) {
+    grid-template-columns: 1fr;
+    gap: 0.3em;
+  }
+}
+
+/* Homepage list: no gray rules between papers */
+.pubs--home {
+  .pub-rows,
+  .pub-row {
+    border: 0;
+  }
+}
+
+.pub-row__year span {
+  display: inline-block;
+  font-size: $type-size-6;
+  font-weight: 600;
+  color: var(--surface);
+  background: var(--text-soft);
+  border-radius: 4px;
+  padding: 0.15em 0.6em;
+}
+
+.pub-row__body p {
+  margin: 0 0 0.25em;
+  font-size: 0.9em;
+  line-height: 1.5;
+}
+
+.pub-row__body .pub-row__title {
+  font-size: 1em;
+  font-weight: 600;
+  color: var(--text);
+}
+
+.pub-row__topics {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.3em;
+  margin-bottom: 0.35em;
+}
+
+.pub-row__body .pub-row__summary {
+  color: var(--text-soft);
+  font-style: italic;
+}
+
+.pub-row__line strong {
+  color: var(--accent);
+  font-weight: 700;
+}
+
+.pub-row__links i {
+  margin-right: 0.3em;
+}
+

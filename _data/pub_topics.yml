@@ -1,0 +1,7 @@
+# Topic filters for the publications list, in display order.
+# key (used in _data/publications.yml) : button label
+llm: "🛡️ LLM Safety & Alignment"
+multimodal: "🎥 Multimodal AI & CV"
+css: "👥 Computational social science"
+evolutionary: "🧬 Evolutionary computation"
+dataset: "💾 Dataset"

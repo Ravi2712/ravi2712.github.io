@@ -2,3 +2,13 @@
 
 {% include analytics.html %}
 {% include /comments-providers/scripts.html %}
+
+<script>
+  // Open every link that leaves this site in a new tab.
+  document.querySelectorAll('a[href]').forEach(function (a) {
+    if (/^https?:/.test(a.protocol) && a.hostname !== location.hostname) {
+      a.target = '_blank';
+      a.rel = 'noopener';
+    }
+  });
+</script>

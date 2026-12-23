@@ -1,0 +1,40 @@
+/* ==========================================================================
+   PALETTE — the single source of site colors (documented in COLORS.md)
+
+   To try a different accent, change $accent-name below and rebuild.
+   Everything else (theme variables, news, publications) reads from here.
+   ========================================================================== */
+
+$accent-name: "orange"; // orange | blue | purple | green
+
+/* Base (light mode) */
+$palette-bg          : #f5f1e9; // warm off-white
+$palette-surface     : #ffffff; // cards
+$palette-text        : #241f1a; // near-black
+$palette-text-soft   : #6b6257; // secondary text
+$palette-border      : #e7e0d2;
+$palette-gray        : #9b9183; // neutral
+
+/* Accents: (strong, soft) for light mode */
+$palette-accents: (
+  "orange": (#c1502e, #f5e3da),
+  "blue":   (#2b6ca3, #dbe9f5),
+  "purple": (#7a52b8, #ece3f7),
+  "green":  (#3f8a56, #e2f0e5),
+);
+
+$accent      : nth(map-get($palette-accents, $accent-name), 1);
+$accent-soft : nth(map-get($palette-accents, $accent-name), 2);
+
+/* Exposed as CSS custom properties for custom components (news, pubs).
+   Dark mode later = redefine these under a prefers-color-scheme query. */
+:root {
+  --bg: #{$palette-bg};
+  --surface: #{$palette-surface};
+  --text: #{$palette-text};
+  --text-soft: #{$palette-text-soft};
+  --border: #{$palette-border};
+  --gray: #{$palette-gray};
+  --accent: #{$accent};
+  --accent-soft: #{$accent-soft};
+}

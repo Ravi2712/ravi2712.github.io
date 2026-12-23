@@ -1,0 +1,162 @@
+# Publications — rendered by _includes/pub-list.html
+#
+# Order doesn't matter; the list is sorted by `date` (newest first).
+# authors:   display names; the one matching site.author.name is bolded.
+#            Append * for equal contribution.
+# et_al:     true when the author list above is truncated
+# topics:    keys from _data/pub_topics.yml
+# highlight: true to show under "Selected Publications" on the homepage
+# summary:   one plain-language sentence
+# links:     name is free text; Paper/arXiv/PDF, GitHub, Dataset/Zenodo get icons
+
+- id: singh2024aya
+  title: "Aya Dataset: An Open-Access Collection for Multilingual Instruction Tuning"
+  authors: [Shivalika Singh, Freddie Vargus, Daniel Dsouza, Börje F. Karlsson, Abinaya Mahendiran, Wei-Yin Ko, Herumb Shandilya, Jay Patel]
+  et_al: true
+  venue: "Annual Meeting of the Association for Computational Linguistics (ACL)"
+  year: 2024
+  date: "2024-08-11"
+  topics: [llm, dataset]
+  highlight: true
+  summary: "Built data processing and release pipelines for 513M+ instruction-tuning examples across 114 languages"
+  links:
+    - name: Paper
+      url: https://aclanthology.org/2024.acl-long.620/
+    - name: Dataset
+      url: https://huggingface.co/datasets/CohereForAI/aya_collection
+
+- id: balci2024podcast
+  title: "Podcast Outcasts: Understanding Rumble's Podcast Dynamics"
+  authors: [Utkucan Balci, Jay Patel, Berkan Balci, Jeremy Blackburn]
+  venue: "Natural Language Processing for Digital Humanities (NLP4DH @ ACL Anthology)"
+  year: 2025
+  date: "2025-05-01"
+  topics: [multimodal, css]
+  highlight: true
+  summary: "Analyzed 13K+ long-form podcast videos from YouTube & Rumble to understand the political leaning"
+  links:
+    - name: Paper
+      url: https://aclanthology.org/2025.nlp4dh-1.6/
+
+- id: patel2025antisemitism
+  title: "Evaluating Large Language Models for Detecting Antisemitism"
+  authors: [Jay Patel, Hrudayangam Mehta, Jeremy Blackburn]
+  venue: "Conference on Empirical Methods in Natural Language Processing (EMNLP)"
+  year: 2025
+  date: "2025-11-01"
+  topics: [llm]
+  highlight: true
+  summary: "Evaluated 8 LLMs to benchmark hate-speech moderation across 3 billion+ tokens"
+  links:
+    - name: Paper
+      url: https://aclanthology.org/2025.emnlp-main.1792/
+    - name: GitHub
+      url: https://github.com/idramalab/quantify-llm-explanations
+
+# Under review — author lists after Jay Patel unknown, so et_al is set.
+# shortcut: dates below only set sort order (matches resume order); replace with real dates/links when public.
+- id: jiang2026negotiation
+  title: "Multi-Agent Negotiation: Disentangling Role-Based Social Biases from Incentives in LLMs"
+  authors: [Jay Patel*, Yanru Jiang*]
+  venue: "Under review (ACL ARR ’26)"
+  year: 2026
+  date: "2026-12-21"
+  topics: [llm]
+  summary: "Evaluated LLMs to measure how social biases and role framing affect negotiation performance"
+  links:
+    - name: arXiv
+      url: https://arxiv.org/abs/2612.35473
+
+- id: patel2026puppets
+  title: "Revealing Personality-trait based AI Companions to be Puppets of Alignment"
+  authors: [Jay Patel]
+  et_al: true
+  venue: "Under review (ACL ARR ’26)"
+  year: 2026
+  date: "2026-12-23"
+  topics: [llm]
+  highlight: true
+  summary: "Investigated LLM steering of pro- and anti-social personality traits through activation-space interventions"
+  links:
+    - name: Preprint
+      url: https://github.com/idramalab/personality-puppet/blob/main/puppet_paper.pdf
+    - name: GitHub
+      url: https://github.com/idramalab/personality-puppet
+
+- id: patel2026culprit
+  title: "CuLPriT: Curating LLM-based Personas through Representational Integration of Traits"
+  authors: [Jay Patel]
+  et_al: true
+  venue: "Under review (ACL ARR ’26)"
+  year: 2026
+  date: "2026-12-22"
+  topics: [llm]
+  summary: "Built a framework to curate LLM personas by composing fine-grained personality facets using trait concept vectors"
+
+- id: patel2026companions
+  title: "Characterizing the Visual Identity of AI Companions over Time on Reddit"
+  authors: [Jay Patel]
+  et_al: true
+  venue: "Under review (AAAI ICWSM ’27)"
+  year: 2026
+  date: "2027-01-01"
+  topics: [multimodal, css]
+  summary: "Analyzed 600K+ images from Reddit to understand how users’ AI companions change over time"
+
+- id: balci2024rumble
+  title: "iDRAMA-rumble-2024: A Dataset of Podcasts from Rumble Spanning 2020 to 2022"
+  authors: [Jay Patel*, Utkucan Balci*, Berkan Balci, Jeremy Blackburn]
+  venue: "Workshop Proceedings of the International AAAI Conference on Web and Social Media (ICWSM)"
+  year: 2024
+  date: "2024-06-03"
+  topics: [multimodal, dataset, css]
+  summary: "Collected, curated, and released 650K+ multimodal data points comprising transcripts, keyframes, and face embeddings"
+  links:
+    - name: Paper
+      url: https://workshop-proceedings.icwsm.org/pdf/2024_07.pdf
+    - name: Dataset
+      url: https://huggingface.co/datasets/iDRAMALab/iDRAMA-rumble-2024
+    - name: GitHub
+      url: https://github.com/idramalab/iDRAMA-rumble-2024
+    - name: Zenodo
+      url: https://zenodo.org/records/10515991
+
+- id: patel2024scored
+  title: "iDRAMA-Scored-2024: A Dataset of the Scored Social Media Platform from 2020 to 2023"
+  authors: [Jay Patel, Pujan Paudel, Emiliano De Cristofaro, Gianluca Stringhini, Jeremy Blackburn]
+  venue: "International AAAI Conference on Web and Social Media (ICWSM)"
+  year: 2024
+  date: "2024-05-28"
+  topics: [dataset, css]
+  summary: "Collected, analyzed, and released 56 million+ social media posts to study communities that migrated from Reddit"
+  links:
+    - name: Paper
+      url: https://doi.org/10.1609/icwsm.v18i1.31444
+    - name: Dataset
+      url: https://huggingface.co/datasets/iDRAMALab/iDRAMA-scored-2024
+    - name: GitHub
+      url: https://github.com/idramalab/iDRAMA-scored-2024
+
+- id: papadamou2023hodl
+  title: "From HODL to MOON: Understanding Community Evolution, Emotional Dynamics, and Price Interplay in the Cryptocurrency Ecosystem"
+  authors: [Kostantinos Papadamou, Jay Patel, Jeremy Blackburn, Philipp Jovanovic, Emiliano De Cristofaro]
+  venue: "arXiv preprint"
+  year: 2023
+  date: "2023-12-12"
+  topics: [css]
+  summary: "Trained a RoBERTa model to detect emotions and ran inference on 130M+ Reddit posts"
+  links:
+    - name: arXiv
+      url: https://arxiv.org/abs/2312.08394
+
+- id: patel2020atlasn
+  title: "Adversarial Threats to Large Satellite Networks (ATLAS-N): A Coevolutionary Approach Based on FlipIt"
+  authors: [Jay Patel, Dhathri H. Somavarapu, Deacon Seals, Daniel R. Tauritz, Davide Guzzetti]
+  venue: "Genetic and Evolutionary Computation Conference (GECCO) Companion"
+  year: 2020
+  date: "2020-07-08"
+  topics: [evolutionary]
+  summary: "Models attacker–defender dynamics in large satellite networks as a FlipIt game and evolves strategies with coevolutionary genetic programming"
+  links:
+    - name: Paper
+      url: https://doi.org/10.1145/3377929.3398133

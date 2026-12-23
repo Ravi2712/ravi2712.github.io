@@ -11,6 +11,7 @@
 */
 
 @import "vendor/breakpoint/breakpoint"; // media query mixins
+@import "palette";
 @import "variables";
 @import "mixins";
 @import "vendor/susy/susy";
@@ -33,6 +34,10 @@
 @import "page";
 @import "archive";
 @import "sidebar";
+@import "news";
+@import "pubs";
+@import "scholar";
+@import "sections";
 
 @import "vendor/font-awesome/fontawesome";
 @import "vendor/font-awesome/solid";

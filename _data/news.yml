@@ -1,0 +1,119 @@
+# News feed — rendered by _includes/news-timeline.html
+#
+# Newest year first, newest item first within a year.
+# type:  Publication | Submitted | Preprint | Talk | Media | Milestone | General
+#        (Publication and Milestone get the accent color)
+# month: short month name, shown next to the type label
+# text:  one sentence, Markdown allowed for links/emphasis
+
+- year: 2027
+  items:
+    # Submission month kept private (user choice) — no month on purpose.
+    - type: Submitted
+      text: >-
+        <span class="news-paper">Characterizing the Visual Identity of AI Companions over Time on Reddit</span>
+        to ICWSM ’27.
+
+- year: 2026
+  items:
+    - type: Milestone
+      month: Dec
+      text: Passed my Ph.D. prospectus oral exam.
+    - type: Submitted
+      month: Oct
+      text: >-
+        <span class="news-paper">CuLPriT: Curating LLM-based Personas through Representational Integration of Traits</span>
+        to the October cycle of ACL Rolling Review (ARR ’26).
+    - type: Submitted
+      month: Oct
+      text: >-
+        [Multi-Agent Negotiation: Disentangling Role-Based Social Biases from Incentives in LLMs](https://arxiv.org/abs/2612.35473)
+        to the October cycle of ACL Rolling Review (ARR ’26).
+    - type: Submitted
+      month: Aug
+      text: >-
+        [Revealing Personality-trait based AI Companions to be Puppets of Alignment](/publications/#patel2026puppets)
+        to the August cycle of ACL Rolling Review (ARR ’26).
+
+- year: 2025
+  items:
+    - type: Publication
+      month: Nov
+      text: >-
+        [Evaluating Large Language Models for Detecting Antisemitism](https://aclanthology.org/2025.emnlp-main.1792/)
+        was published at EMNLP ’25.
+    - type: General
+      month: Summer
+      text: >-
+        Worked as an AI Research Intern at Comcast, building multimodal computer-vision pipelines for sports videos.
+    - type: Publication
+      month: May
+      text: >-
+        [Podcast Outcasts](https://aclanthology.org/2025.nlp4dh-1.6/), our study of podcasts on YouTube and Rumble,
+        was published at NLP4DH ’25.
+
+- year: 2024
+  items:
+    - type: Submitted
+      month: Sep
+      text: >-
+        [Podcast Outcasts](https://aclanthology.org/2025.nlp4dh-1.6/), our study of
+        podcasts on YouTube and Rumble, to ICWSM ’25.
+    - type: Talk
+      month: Jun
+      text: Presented our work at AAAI ICWSM ’24 in Buffalo, NY.
+    - type: Publication
+      month: Feb
+      text: >-
+        [Aya Dataset: An Open-Access Collection for Multilingual Instruction Tuning](https://aclanthology.org/2024.acl-long.620/)
+        with Cohere For AI was accepted at ACL ’24.
+    - type: Publication
+      month: Jan
+      text: >-
+        [iDRAMA-Scored-2024: A Dataset of the Scored Social Media Platform from 2020 to 2023](https://ojs.aaai.org/index.php/ICWSM/article/view/31444)
+        was accepted at ICWSM ’24.
+    - type: Publication
+      month: Jan
+      text: >-
+        [iDRAMA-rumble-2024: A Dataset of Podcasts from Rumble Spanning 2020 to 2022](https://workshop-proceedings.icwsm.org/pdf/2024_07.pdf)
+        was accepted at ICWSM ’24.
+
+- year: 2023
+  items:
+    - type: Talk
+      month: Oct
+      text: >-
+        Presented a poster on [detecting extremist symbols in web images](https://drive.google.com/file/d/10qklakUNNcrYEaSfaJHsxbcEnsr4XKS_/view)
+        at the SUNY-AI Symposium in Albany, NY.
+    # - type: Preprint
+    #   month: Oct
+    #   text: Submitted a paper on community migration from Reddit to alternative platforms to WWW ’24 (rejected).
+    - type: General
+      month: Aug
+      text: >-
+        Joined Cohere For AI's [Aya project](https://cohere.com/research/aya) as a
+        Gujarati language ambassador.
+    - type: Preprint
+      month: May
+      text: >-
+        Released [From HODL to MOON: Understanding Crypto Communities on Reddit](https://arxiv.org/abs/2312.08394).
+
+- year: 2022
+  items:
+    - type: Milestone
+      month: Dec
+      text: Advanced to Ph.D. candidacy.
+    - type: Media
+      month: Sep
+      text: >-
+        Our computer-vision work detecting the Kekistani flag across 1M 4chan images was covered by
+        [USA Today](https://www.benton.org/content/propaganda-digital-age-how-memes-are-weaponized-spread-disinformation-usa-today).
+
+- year: 2021
+  items:
+    - type: General
+      month: Sep
+      text: Started my Ph.D. at SUNY Binghamton in the [iDRAMA Lab](http://idrama.science).
+    - type: Milestone
+      month: Jul
+      text: Graduated from Auburn University with a master's focused on AI agents and evolutionary computing.

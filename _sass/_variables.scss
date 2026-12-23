@@ -47,20 +47,21 @@ $type-size-8                : 0.625em;  // ~10px
    Colors
    ========================================================================== */
 
-$gray                       : #7a8288;
-$dark-gray                  : mix(#000, $gray, 40%);
-$darker-gray                : mix(#000, $gray, 60%);
-$light-gray                 : mix(#fff, $gray, 50%);
-$lighter-gray               : mix(#fff, $gray, 90%);
+/* Values come from _palette.scss — change colors there, not here. */
+$gray                       : $palette-gray;
+$dark-gray                  : $palette-text-soft;
+$darker-gray                : $palette-text;
+$light-gray                 : mix($palette-bg, $gray, 50%);
+$lighter-gray               : $palette-border;
 
-$body-color                 : #fff;
-$background-color           : #fff;
-$code-background-color      : #fafafa;
+$body-color                 : $palette-bg;
+$background-color           : $palette-bg;
+$code-background-color      : $palette-surface;
 $code-background-color-dark : $light-gray;
-$text-color                 : $dark-gray;
-$border-color               : $lighter-gray;
+$text-color                 : $palette-text;
+$border-color               : $palette-border;
 
-$primary-color              : #7a8288;
+$primary-color              : $palette-text-soft;
 $success-color              : #62c462;
 $warning-color              : #f89406;
 $danger-color               : #ee5f5b;
@@ -90,11 +91,12 @@ $xing-color                 : #006567;
 
 
 /* links */
-$link-color                 : $info-color;
+$link-color                 : $accent;
 $link-color-hover           : mix(#000, $link-color, 25%);
-$link-color-visited         : mix(#fff, $link-color, 25%);
+$link-color-visited         : $link-color;
 $masthead-link-color        : $primary-color;
-$masthead-link-color-hover  : mix(#000, $primary-color, 25%);
+$masthead-link-color-hover  : $accent;
+$masthead-link-color-active : mix(#000, $accent, 20%);
 
 
 /*

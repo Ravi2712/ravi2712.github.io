@@ -1,0 +1,52 @@
+{%- comment -%}
+  Renders site.data.publications, newest first.
+    {% include pub-list.html home=true %}  → only papers with `highlight: true` (homepage)
+    {% include pub-list.html %}            → every paper with topic filters
+  Filtering is done by assets/js/pubs.js; without JS every paper is shown.
+{%- endcomment -%}
+{%- assign pubs = site.data.publications | sort: "date" | reverse -%}
+{%- if include.home -%}{%- assign pubs = pubs | where: "highlight", true -%}{%- endif -%}
+<div class="pubs{% if include.home %} pubs--home{% endif %}" data-pub-default="all">
+{%- unless include.home -%}
+<div class="pub-filters">
+<span class="pub-filters__label">Topic:</span>
+<button type="button" class="pub-filter" data-pub-filter="all">🌐 All</button>
+{%- for topic in site.data.pub_topics -%}
+<button type="button" class="pub-filter" data-pub-filter="{{ topic[0] }}">{{ topic[1] }}</button>
+{%- endfor -%}
+</div>
+{%- endunless -%}
+<ol class="pub-rows">
+{%- for pub in pubs -%}
+<li class="pub-row" id="{{ pub.id }}" data-topics="{{ pub.topics | join: ' ' }}">
+<div class="pub-row__year"><span>{{ pub.year }}</span></div>
+<div class="pub-row__body">
+<p class="pub-row__title">{{ pub.title }}</p>
+{%- unless include.home -%}
+<div class="pub-row__topics">{%- for t in pub.topics -%}<button type="button" class="pub-topic" data-pub-filter="{{ t }}">{{ site.data.pub_topics[t] | default: t }}</button>{%- endfor -%}</div>
+{%- endunless -%}
+<p class="pub-row__line">🧑‍💻 {% for a in pub.authors -%}
+{%- assign a_name = a | remove: "*" -%}
+{%- if a_name == site.author.name -%}<strong>{{ a }}</strong>{%- else -%}{{ a }}{%- endif -%}
+{%- unless forloop.last %}, {% endunless -%}
+{%- endfor -%}{%- if pub.et_al %}, et al.{% endif -%}</p>
+<p class="pub-row__line">🏠 {{ pub.venue }}</p>
+{%- if pub.summary -%}<p class="pub-row__summary">{{ pub.summary }}</p>{%- endif -%}
+{%- if pub.links -%}
+<p class="pub-row__line pub-row__links">🔗 {% for link in pub.links -%}
+{%- case link.name -%}
+{%- when "GitHub" -%}{%- assign icon = "fab fa-github" -%}
+{%- when "Dataset", "Zenodo" -%}{%- assign icon = "fas fa-database" -%}
+{%- when "Paper", "arXiv", "PDF", "Preprint", "DOI" -%}{%- assign icon = "fas fa-file-pdf" -%}
+{%- else -%}{%- assign icon = "fas fa-link" -%}
+{%- endcase -%}
+<a href="{{ link.url }}"><i class="{{ icon }}" aria-hidden="true"></i>{{ link.name }}</a>
+{%- unless forloop.last %} | {% endunless -%}
+{%- endfor -%}</p>
+{%- endif -%}
+</div>
+</li>
+{%- endfor -%}
+</ol>
+</div>
+<script src="{{ '/assets/js/pubs.js' | relative_url }}" defer></script>

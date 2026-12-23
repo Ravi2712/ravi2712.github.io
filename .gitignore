@@ -2,3 +2,11 @@ _site/
 .DS_Store
 **/.DS_Store
 
+_temp/
+PLAN.md
+
+# Private resume-redaction tooling (kept local)
+.redact_targets
+redact_resume.py
+pre-commit.hook
+PROGRESS.md

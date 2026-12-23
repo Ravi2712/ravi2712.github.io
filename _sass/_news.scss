@@ -1,0 +1,90 @@
+/* ==========================================================================
+   NEWS TIMELINE (homepage preview and /news/)
+   Colors come from the CSS custom properties in _palette.scss.
+   ========================================================================== */
+
+/* Per-type label color: accent for milestones, soft text for preprints, gray otherwise */
+.news-timeline .t-publication,
+.news-timeline .t-milestone { --type-color: var(--accent); }
+.news-timeline .t-preprint,
+.news-timeline .t-submitted { --type-color: var(--text-soft); }
+
+/* Emoji per type, so submissions, preprints and publications read apart at a glance */
+.t-publication .news-type::before { content: "📚 "; }
+.t-submitted   .news-type::before { content: "📤 "; }
+.t-preprint    .news-type::before { content: "📝 "; }
+.t-talk        .news-type::before { content: "🎤 "; }
+.t-media       .news-type::before { content: "🗞️ "; }
+.t-milestone   .news-type::before { content: "🎓 "; }
+.t-general     .news-type::before { content: "🙋 "; }
+
+.news-timeline {
+  list-style: none;
+  margin: 0.75em 0 1em 0.35em;
+  padding: 0 0 0 1.5em;
+  border-left: 1px solid var(--border);
+
+  li {
+    position: relative;
+    padding-bottom: 1.1em;
+    line-height: 1.55;
+
+    /* 10px dot centered on the 1px line */
+    &::before {
+      content: "";
+      position: absolute;
+      left: calc(-1.5em - 5.5px);
+      top: 0.3em;
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: var(--bg);
+      border: 1px solid var(--gray);
+    }
+
+    &.t-publication::before,
+    &.t-milestone::before {
+      background: var(--accent);
+      border-color: var(--accent);
+    }
+
+    &:last-child {
+      padding-bottom: 0.25em;
+    }
+  }
+}
+
+.news-type {
+  display: block;
+  margin-bottom: 0.15em;
+  font-size: $type-size-7;
+  font-weight: 600;
+  line-height: 1.2;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--type-color, var(--gray));
+}
+
+.news-text {
+  font-size: 0.95em;
+}
+
+.news-year {
+  margin-bottom: 1.5em;
+}
+
+.news-year__heading {
+  display: flex;
+  align-items: baseline;
+  border-bottom: none;
+
+  .news-count {
+    margin-left: auto;
+    font-size: $type-size-6;
+    font-weight: normal;
+    color: var(--gray);
+  }
+}
+
+/* Paper title with no public link yet: accent color, not clickable */
+.news-paper { color: var(--accent); }

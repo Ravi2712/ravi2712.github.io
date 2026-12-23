@@ -1,0 +1,84 @@
+{
+  "profile_url": "https://scholar.google.com/citations?user=8SNiVc4AAAAJ&hl=en",
+  "updated": "2026-12-22",
+  "citations": 374,
+  "citations_recent": 371,
+  "h_index": 4,
+  "h_index_recent": 4,
+  "i10_index": 2,
+  "i10_index_recent": 2,
+  "publications": [
+    {
+      "title": "Evaluating Large Language Models for Detecting Antisemitism",
+      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=8SNiVc4AAAAJ&pagesize=100&sortby=pubdate&citation_for_view=8SNiVc4AAAAJ:LkGwnXOMwfcC",
+      "authors": "J Patel, H Mehta, J Blackburn",
+      "venue": "[EMNLP 2025] Proceedings of the 2025 Conference on Empirical Methods in …",
+      "year": 2025,
+      "citations": 4,
+      "citations_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=2992043431677551618"
+    },
+    {
+      "title": "Mapping the Infodemic: Geolocating Reddit Users and Unsupervised Topic Modeling of COVID-19-Related Misinformation",
+      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=8SNiVc4AAAAJ&pagesize=100&sortby=pubdate&citation_for_view=8SNiVc4AAAAJ:Tyk-4Ss8FVUC",
+      "authors": "L Alarfaj, J Blackburn, M Amjad, J Patel, Z Ertem",
+      "venue": "Information 16 (9), 748",
+      "year": 2025,
+      "citations": 2,
+      "citations_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=11216122840560735268"
+    },
+    {
+      "title": "Podcast outcasts: Understanding Rumble’s podcast dynamics",
+      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=8SNiVc4AAAAJ&pagesize=100&sortby=pubdate&citation_for_view=8SNiVc4AAAAJ:roLk4NBRz8UC",
+      "authors": "U Balci, J Patel, B Balci, J Blackburn",
+      "venue": "[ACL NLP4DH 2025] Proceedings of the 5th International Conference on Natural …",
+      "year": 2025,
+      "citations": 5,
+      "citations_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=4005722293992067783"
+    },
+    {
+      "title": "idrama-scored-2024: A dataset of the scored social media platform from 2020 to 2023",
+      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=8SNiVc4AAAAJ&pagesize=100&sortby=pubdate&citation_for_view=8SNiVc4AAAAJ:2osOgNQ5qMEC",
+      "authors": "J Patel, P Paudel, E De Cristofaro, G Stringhini, J Blackburn",
+      "venue": "[ICWSM 2024] Proceedings of the International AAAI Conference on Web and …",
+      "year": 2024,
+      "citations": 10,
+      "citations_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=4401908816549984139"
+    },
+    {
+      "title": "Aya dataset: An open-access collection for multilingual instruction tuning",
+      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=8SNiVc4AAAAJ&pagesize=100&sortby=pubdate&citation_for_view=8SNiVc4AAAAJ:9yKSN-GCB0IC",
+      "authors": "S Singh, F Vargus, D Dsouza, BF Karlsson, A Mahendiran, WY Ko, ...",
+      "venue": "[ACL 2024]",
+      "year": 2024,
+      "citations": 343,
+      "citations_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=8445225482174528918,13293890614349946474"
+    },
+    {
+      "title": "iDRAMA-rumble-2024: A Dataset of Podcasts from Rumble Spanning 2020 to 2022",
+      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=8SNiVc4AAAAJ&pagesize=100&sortby=pubdate&citation_for_view=8SNiVc4AAAAJ:qjMakFHDy7sC",
+      "authors": "J Patel, U Balci, B Balci, J Blackburn",
+      "venue": "[ICWSM CySoc 2024] International Workshop on Cyber Social Threats 2024, AAAI …",
+      "year": 2024,
+      "citations": 3,
+      "citations_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=2871186334902496430,10307852759990245032"
+    },
+    {
+      "title": "From HODL to MOON: Understanding community evolution, emotional dynamics, and price interplay in the cryptocurrency ecosystem",
+      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=8SNiVc4AAAAJ&pagesize=100&sortby=pubdate&citation_for_view=8SNiVc4AAAAJ:d1gkVwhDpl0C",
+      "authors": "K Papadamou, J Patel, J Blackburn, P Jovanovic, E De Cristofaro",
+      "venue": "arXiv preprint arXiv:2312.08394",
+      "year": 2023,
+      "citations": 6,
+      "citations_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=12922577647334825716"
+    },
+    {
+      "title": "Adversarial threats to large satellite networks (ATLAS-N) a coevolutionary approach based on flipit",
+      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=8SNiVc4AAAAJ&pagesize=100&sortby=pubdate&citation_for_view=8SNiVc4AAAAJ:u5HHmVD_uO8C",
+      "authors": "J Patel, DH Somavarapu, D Seals, DR Tauritz, D Guzzetti",
+      "venue": "[GECCO 2020] Proceedings of the 2020 Genetic and Evolutionary Computation …",
+      "year": 2020,
+      "citations": 1,
+      "citations_url": ""
+    }
+  ]
+}

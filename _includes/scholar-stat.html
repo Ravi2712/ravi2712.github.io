@@ -1,0 +1,6 @@
+{%- comment -%}
+  One number from Google Scholar (_data/scholar.json), for use inline in text:
+    {% include scholar-stat.html stat="citations" %}
+  stat: citations | h_index | i10_index (add _recent for the "since" column)
+{%- endcomment -%}
+{{- site.data.scholar[include.stat] -}}

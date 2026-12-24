@@ -1,5 +1,5 @@
 {%- comment -%}
-  Renders site.data.news as a dotted timeline.
+  Renders site.data.news as a timeline (filled mark = done, hollow = submitted or preprint).
     {% include news-timeline.html limit=5 %}  → flat list of the latest 5 items
     {% include news-timeline.html %}          → every item, grouped by year
 {%- endcomment -%}
@@ -11,7 +11,7 @@
 {%- for item in group.items -%}
 {%- if news_shown < news_limit -%}
 {%- assign news_shown = news_shown | plus: 1 -%}
-<li class="t-{{ item.type | downcase }}"><span class="news-type">{{ item.type }} · {{ item.month }} {{ group.year }}</span><div class="news-text">{{ item.text | markdownify | remove: '<p>' | remove: '</p>' | strip }}</div></li>
+<li class="t-{{ item.type | downcase }}"><span class="news-type"><b>{{ item.type }}</b> {{ item.month }} {{ group.year }}</span><div class="news-text">{{ item.text | markdownify | remove: '<p>' | remove: '</p>' | strip }}</div></li>
 {%- endif -%}
 {%- endfor -%}
 {%- endfor -%}
@@ -20,10 +20,10 @@
 <div class="news-archive">
 {%- for group in site.data.news -%}
 <section class="news-year" id="news-{{ group.year }}">
-<h2 class="news-year__heading">{{ group.year }} <span class="news-count">{{ group.items | size }} item{% if group.items.size != 1 %}s{% endif %}</span></h2>
+<h2>{{ group.year }}</h2>
 <ol class="news-timeline">
 {%- for item in group.items -%}
-<li class="t-{{ item.type | downcase }}"><span class="news-type">{{ item.type }} · {{ item.month }}</span><div class="news-text">{{ item.text | markdownify | remove: '<p>' | remove: '</p>' | strip }}</div></li>
+<li class="t-{{ item.type | downcase }}"><span class="news-type"><b>{{ item.type }}</b> {{ item.month }}</span><div class="news-text">{{ item.text | markdownify | remove: '<p>' | remove: '</p>' | strip }}</div></li>
 {%- endfor -%}
 </ol>
 </section>

@@ -14,11 +14,10 @@
           row.dataset.topics.split(" ").indexOf(filter) === -1;
       });
       buttons.forEach(function (b) {
-        b.classList.toggle("is-active", b.dataset.pubFilter === filter);
+        b.setAttribute("aria-pressed", String(b.dataset.pubFilter === filter));
       });
     }
 
-    // Covers both the filter bar and the clickable topic tags on each paper.
     root.addEventListener("click", function (e) {
       var btn = e.target.closest("[data-pub-filter]");
       if (btn) apply(btn.dataset.pubFilter);

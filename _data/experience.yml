@@ -1,0 +1,27 @@
+# Homepage "Experience" section, newest first. Dates and titles match the resume.
+- role: AI Research Intern
+  org: Comcast
+  place: New York
+  dates: Summer ’25
+  text: Built a computer-vision system to analyze sports videos.
+- role: Ph.D., Computer Science
+  org: Binghamton University (SUNY)
+  place: iDRAMA Lab
+  dates: 2021 – 2027 (expected)
+  text: Advised by Dr. Jeremy Blackburn.
+- role: M.S., Computer Science
+  org: Auburn University
+  dates: May 2021
+  text: Computational game theory using genetic programming.
+- role: Software Engineer Intern, iOS
+  org: IMVU
+  place: Redwood City, CA
+  dates: Jul – Dec 2017
+- role: Software Engineer
+  org: Attala Systems
+  place: San Jose, CA
+  dates: Mar – Jul 2017
+- role: iOS Application Developer
+  org: Cimcon Software
+  place: India
+  dates: Apr 2014 – Aug 2015

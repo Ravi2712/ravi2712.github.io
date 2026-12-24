@@ -1,0 +1,41 @@
+# Homepage "steer me" dial: one entry per stop, -3 to 3. Rendered by _layouts/home.html + assets/js/steer.js.
+# value 0 is the real introduction (also what search engines and no-JS visitors see).
+# weight / casual: how the typeface changes at that stop (weight 300-1000, casual 0-1).
+# note: replaces the help text under the dial while that stop is active.
+- value: -3
+  hello: "…"
+  lead: "I would rather rather not not not not not not not"
+  weight: 300
+  casual: 0
+  note: "Oversteered. Push a real model’s activations too far and it breaks down like this too."
+- value: -2
+  hello: "Oh. Hi."
+  lead: "I work on LLM safety. The papers explain it better than I can. They’re further down."
+  weight: 400
+  casual: 0
+- value: -1
+  hello: "Hi, I’m Jay."
+  lead: "I study how LLMs behave, mostly quietly, and try to make them safer and more reliable."
+  weight: 540
+  casual: 0
+- value: 0
+  hello: "Hi, I’m Jay. 👋"
+  lead: "I’m an AI researcher studying how LLMs behave and how to make them safer and more reliable."
+  weight: 680
+  casual: 0
+- value: 1
+  hello: "Hey there, I’m Jay! 👋"
+  lead: "I find out how LLMs behave, then help make them safer. Ask me about it, I’ll happily talk!"
+  weight: 760
+  casual: 0.6
+- value: 2
+  hello: "HI!! I’m Jay!! 🎉"
+  lead: "LLMs have PERSONAS and I get to STEER them! Let’s get coffee! Let’s get two coffees!"
+  weight: 880
+  casual: 1
+- value: 3
+  hello: "HI HI HI HI HI"
+  lead: "hello hello amazing amazing coffee coffee coffee coffee coffee coffee coffee"
+  weight: 1000
+  casual: 1
+  note: "Oversteered. Push a real model’s activations too far and it breaks down like this too."

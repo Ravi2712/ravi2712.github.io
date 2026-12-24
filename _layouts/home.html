@@ -1,0 +1,91 @@
+---
+layout: default
+---
+{%- assign intro = site.data.steering | where: "value", 0 | first -%}
+{%- assign resume = site.data.navigation.main | where: "title", "Resume" | first -%}
+<main id="main" class="wrap">
+  <section class="hero">
+    <div>
+      <div class="steered">
+        <h1>{{ intro.hello }}</h1>
+        <p>{{ intro.lead }}</p>
+      </div>
+      <div class="steer" data-sign="0">
+        <div class="steer__top">
+          <label for="steer-input">Steer me</label>
+          <button class="steer__reset" type="button" hidden>Reset</button>
+        </div>
+        <input id="steer-input" type="range" min="-3" max="3" step="1" value="0" aria-describedby="steer-note">
+        <div class="steer__ends" aria-hidden="true"><span>Introverted</span><span>Extraverted</span></div>
+        <p class="steer__note" id="steer-note">I steer personality traits in LLMs for my research. This is a toy version for my own intro. No model is running, the lines are pre-written.</p>
+      </div>
+      <div class="actions">
+        <a class="button" href="{{ resume.url | relative_url }}">Resume (PDF)</a>
+        <a href="{{ site.author.googlescholar }}">{% include icon.html name="Google Scholar" %}Google Scholar</a>
+        <a href="https://github.com/{{ site.author.github }}">{% include icon.html name="GitHub" %}GitHub</a>
+        <a href="https://www.linkedin.com/in/{{ site.author.linkedin }}">{% include icon.html name="LinkedIn" %}LinkedIn</a>
+      </div>
+    </div>
+    <div class="portrait">
+      <canvas aria-hidden="true"></canvas>
+      <div class="portrait__photo hangs"><img src="{{ '/images/profile-2026-720.webp' | relative_url }}" width="720" height="900" alt="{{ site.author.name }}" fetchpriority="high"></div>
+    </div>
+  </section>
+
+  <section class="section section--about" aria-label="About">
+    <div class="bio">{{ content }}</div>
+    <dl class="facts">
+      <div><dt>Looking for</dt><dd>AI Research Scientist roles in industry, 2027</dd></div>
+      <div><dt>Degree</dt><dd>Ph.D. in Computer Science, expected 2027</dd></div>
+      <div><dt>Focus</dt><dd>{{ site.author.tagline | replace: " | ", ", " }}</dd></div>
+      <div><dt>Citations</dt><dd><a href="{{ site.author.googlescholar }}">{% include scholar-stat.html stat="citations" %} on Google Scholar</a></dd></div>
+      <div><dt>In the press</dt><dd><a href="https://www.benton.org/content/propaganda-digital-age-how-memes-are-weaponized-spread-disinformation-usa-today">USA Today</a>, on finding extremist symbols in 1M 4chan images</dd></div>
+      <div><dt>Based in</dt><dd>{{ site.author.location }}</dd></div>
+    </dl>
+  </section>
+
+  <section class="section" aria-labelledby="h-pubs">
+    <h2 id="h-pubs">Selected publications</h2>
+    <div>
+      {% include pub-list.html home=true %}
+      <p class="section__more"><a href="{{ '/publications/' | relative_url }}">All {{ site.data.publications | size }} publications</a></p>
+    </div>
+  </section>
+
+  <section class="section" aria-labelledby="h-exp">
+    <h2 id="h-exp">Experience</h2>
+    <ol class="jobs">
+      {%- for job in site.data.experience -%}
+      <li>
+        <span class="jobs__dates">{{ job.dates }}</span>
+        <div>
+          <h3>{{ job.role }}</h3>
+          <span class="jobs__org">{{ job.org }}{% if job.place %}, {{ job.place }}{% endif %}</span>
+          {%- if job.text %}<p>{{ job.text }}</p>{% endif -%}
+        </div>
+      </li>
+      {%- endfor -%}
+    </ol>
+  </section>
+
+  <section class="section" aria-labelledby="h-dots">
+    <h2 id="h-dots">Dots, an app I built</h2>
+    <div class="product">
+      <div>
+        <p>A private, on-device AI app that curates moments from your photo library on Mac and Windows. It has 100 beta users.</p>
+        <a class="button" href="{{ '/dots/' | relative_url }}" target="_blank" rel="noopener">See Dots</a>
+      </div>
+      <a class="product__image" href="{{ '/dots/' | relative_url }}" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="{{ '/images/dots-card.webp' | relative_url }}" width="900" height="473" alt="" loading="lazy"></a>
+    </div>
+  </section>
+
+  <section class="section" aria-labelledby="h-contact">
+    <h2 id="h-contact">Contact</h2>
+    <div>
+      <p class="contact-line">Want to chat about my work? Feel free to reach out:</p>
+      <span class="contact-email">[firstinitial][lastname]67@binghamton.edu</span>
+    </div>
+  </section>
+</main>
+<script type="application/json" id="steer-data">{{ site.data.steering | jsonify | replace: "</", "<\/" }}</script>
+<script src="{{ '/assets/js/steer.js' | relative_url }}?v={{ site.time | date: '%s' }}" defer></script>
